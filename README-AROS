@@ -1,0 +1,11 @@
+This is the AROS 64-bit porting of VVVVVV.
+The game is a famous indie platform released in 2010 by Terry
+Cavanagh. It uses SDL2 library and the AROS project is built
+using Code::Blocks 25.
+
+VVVVVV requires the original assets, namely, data.zip file
+must be copied inside the folder of the game.
+
+Source code and additional information are available here
+https://github.com/sonountaleban/VVVVVV
+
