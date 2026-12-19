@@ -1,5 +1,6 @@
 # Build objects
 build/
+obj/
 flibitBuild/
 CMakeCache.txt
 CMakeFiles/
